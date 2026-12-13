@@ -76,3 +76,10 @@ main {
 .app:focus-visible .label { text-decoration: underline; }
 
 .label { font-weight: 600; font-size: 1rem; }
+
+.stats {
+  margin-top: -6px;
+  font-size: .8rem;
+  color: #a58bd6;
+  font-variant-numeric: tabular-nums;
+}
