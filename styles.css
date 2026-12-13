@@ -24,10 +24,22 @@ main {
   padding: 48px 24px;
 }
 
+.logo-link { display: block; }
+
 .logo {
+  display: block;
   width: min(230px, 55vw);
   height: auto;
+  transition: transform .2s ease, filter .2s ease;
 }
+
+.logo-link:hover .logo,
+.logo-link:focus-visible .logo {
+  transform: scale(1.03);
+  filter: drop-shadow(0 0 24px rgba(160, 90, 255, .45));
+}
+
+.logo-link:focus-visible { outline: none; }
 
 .apps {
   display: flex;
