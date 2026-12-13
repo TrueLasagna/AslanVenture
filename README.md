@@ -1,7 +1,6 @@
-# personal-site
+# Aslan Venture
 
-A small static site listing the projects I work on. No build step.
+A one-page static site: the lion logo and app-style icons that link to my sites. No build step.
 
-- **Add a project:** edit `projects.js` and copy an entry.
-- **Run locally:** open `index.html`, or `npx serve .`
-- **Deploy:** import the repo in Vercel (framework preset: Other), or enable GitHub Pages on `main`.
+- **Add or change a link:** edit the `<a class="app">` blocks in `index.html`.
+- **Deploy:** Vercel deploys `main` automatically.
