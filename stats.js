@@ -11,7 +11,7 @@
         var s = data.sites[el.getAttribute("data-stats")];
         if (!s) return;
         el.innerHTML = "";
-        [[s.visitors, "visitors"], [s.pageviews, "page views"]].forEach(function (row) {
+        [[s.visitors, "visitors"]].forEach(function (row) {
           var line = document.createElement("span");
           var num = document.createElement("strong");
           num.textContent = fmt.format(row[0]);

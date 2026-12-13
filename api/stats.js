@@ -30,7 +30,7 @@ async function count(site, token) {
   const body = await res.json();
   const d = body && body.data;
   if (!d || typeof d.visitors !== "number") return null;
-  return { visitors: d.visitors, pageviews: d.pageviews };
+  return { visitors: d.visitors };
 }
 
 module.exports = async function handler(req, res) {
