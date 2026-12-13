@@ -1,7 +1,5 @@
 :root {
   --bg: #000;
-  --purple: #b45cff;
-  --purple-deep: #5b28d1;
   --text: #ece6ff;
 }
 
@@ -50,21 +48,10 @@ main {
 .icon {
   width: 96px;
   height: 96px;
-  border-radius: 24px;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(180deg, var(--purple), var(--purple-deep));
+  border-radius: 50%;
+  display: block;
   box-shadow: 0 8px 30px rgba(140, 70, 255, .25);
   transition: transform .15s ease, box-shadow .15s ease;
-}
-
-.icon svg {
-  width: 48px;
-  height: 48px;
-  fill: none;
-  stroke: #fff;
-  stroke-width: 1.6;
-  stroke-linejoin: round;
 }
 
 .app:hover .icon,
